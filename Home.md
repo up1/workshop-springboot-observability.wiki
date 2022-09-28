@@ -1,4 +1,9 @@
+* https://learncsdesigns.medium.com/microservices-observability-design-patterns-3408ddeb89e6
 * https://cassiomolin.com/2019/06/30/log-aggregation-with-spring-boot-elastic-stack-and-docker/
-* https://github.com/cassiomolin/log-aggregation-spring-boot-elastic-stack
-
+  * https://github.com/cassiomolin/log-aggregation-spring-boot-elastic-stack
+* https://www.xenonstack.com/insights/observability-vs-monitoring
 * https://engineering.linecorp.com/en/blog/monitoring-applications-prometheus-metricat/
+* https://fizalihsan.github.io/technology/observability.html
+* https://www.upnxtblog.com/index.php/2020/06/01/7-container-design-principles-that-you-should-know/
+* https://kubernetes.io/blog/2018/03/principles-of-container-app-design/
+* https://hemantjain.medium.com/7-design-principals-for-containers-a6135ef13182
